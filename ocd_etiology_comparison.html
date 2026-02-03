@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCD Etiology: Trauma vs. Genetic</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        .diagram-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .pathway {
+            flex: 1;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .trauma-title {
+            color: #6a1b9a;
+        }
+        .genetic-title {
+            color: #d32f2f;
+        }
+        .legend {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        .legend h3 {
+            margin-top: 0;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+        }
+        .legend-color {
+            width: 30px;
+            height: 30px;
+            margin-right: 10px;
+            border-radius: 3px;
+            border: 2px solid #333;
+        }
+        .key-points {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f3e5f5;
+            border-radius: 5px;
+        }
+        .key-points h3 {
+            margin-top: 0;
+            color: #6a1b9a;
+        }
+        .key-points ul {
+            line-height: 1.8;
+        }
+        .comparison-table {
+            margin-top: 30px;
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .comparison-table th,
+        .comparison-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .comparison-table th {
+            background-color: #6a1b9a;
+            color: white;
+        }
+        .comparison-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>OCD Development Pathways</h1>
+        <p class="subtitle">Comparing Trauma/Environment-Induced vs. Genetic Predisposition</p>
+
+        <div class="diagram-container">
+            <!-- Trauma/Environment-Induced OCD -->
+            <div class="pathway">
+                <h2 class="trauma-title">Trauma/Environment-Induced OCD</h2>
+                <svg width="450" height="850" viewBox="0 0 450 850">
+                    <!-- Trauma/Stress Trigger -->
+                    <rect x="75" y="20" width="300" height="70" rx="10" fill="#ff6f00" stroke="#e65100" stroke-width="3"/>
+                    <text x="225" y="45" text-anchor="middle" font-size="14" font-weight="bold" fill="white">TRAUMA / CHRONIC STRESS</text>
+                    <text x="225" y="65" text-anchor="middle" font-size="11" fill="white">Abuse, neglect, major life stress,</text>
+                    <text x="225" y="80" text-anchor="middle" font-size="11" fill="white">learned behaviors, environmental factors</text>
+
+                    <!-- HPA Axis Activation -->
+                    <rect x="75" y="130" width="300" height="60" rx="10" fill="#f57c00" stroke="#e65100" stroke-width="3"/>
+                    <text x="225" y="155" text-anchor="middle" font-size="13" font-weight="bold" fill="white">HPA Axis Dysregulation</text>
+                    <text x="225" y="175" text-anchor="middle" font-size="11" fill="white">Chronic cortisol elevation</text>
+
+                    <!-- Amygdala -->
+                    <rect x="75" y="230" width="140" height="70" rx="10" fill="#ab47bc" stroke="#6a1b9a" stroke-width="3"/>
+                    <text x="145" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Amygdala</text>
+                    <text x="145" y="275" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffeb3b">HYPERACTIVE</text>
+                    <text x="145" y="290" text-anchor="middle" font-size="10" fill="white">Fear & threat</text>
+
+                    <!-- Hippocampus -->
+                    <rect x="235" y="230" width="140" height="70" rx="10" fill="#8e24aa" stroke="#4a148c" stroke-width="3"/>
+                    <text x="305" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Hippocampus</text>
+                    <text x="305" y="275" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffeb3b">ALTERED</text>
+                    <text x="305" y="290" text-anchor="middle" font-size="10" fill="white">Trauma memory</text>
+
+                    <!-- Convergence to CSTC Circuit -->
+                    <rect x="100" y="340" width="250" height="50" rx="10" fill="#7b1fa2" stroke="#4a148c" stroke-width="3"/>
+                    <text x="225" y="365" text-anchor="middle" font-size="12" font-weight="bold" fill="white">SECONDARY IMPACT ON</text>
+                    <text x="225" y="382" text-anchor="middle" font-size="12" font-weight="bold" fill="white">CSTC CIRCUIT</text>
+
+                    <!-- OFC -->
+                    <rect x="125" y="430" width="200" height="70" rx="10" fill="#ce93d8" stroke="#6a1b9a" stroke-width="3"/>
+                    <text x="225" y="455" text-anchor="middle" font-size="13" font-weight="bold">Orbitofrontal</text>
+                    <text x="225" y="472" text-anchor="middle" font-size="13" font-weight="bold">Cortex</text>
+                    <text x="225" y="490" text-anchor="middle" font-size="10" fill="#4a148c">Becomes hyperactive</text>
+
+                    <!-- ACC -->
+                    <rect x="125" y="540" width="200" height="70" rx="10" fill="#ce93d8" stroke="#6a1b9a" stroke-width="3"/>
+                    <text x="225" y="565" text-anchor="middle" font-size="13" font-weight="bold">Anterior Cingulate</text>
+                    <text x="225" y="582" text-anchor="middle" font-size="13" font-weight="bold">Cortex</text>
+                    <text x="225" y="600" text-anchor="middle" font-size="10" fill="#4a148c">Anxiety-driven</text>
+
+                    <!-- Striatum -->
+                    <rect x="125" y="650" width="200" height="70" rx="10" fill="#ba68c8" stroke="#6a1b9a" stroke-width="3"/>
+                    <text x="225" y="675" text-anchor="middle" font-size="13" font-weight="bold">Striatum</text>
+                    <text x="225" y="692" text-anchor="middle" font-size="13" font-weight="bold">(Caudate)</text>
+                    <text x="225" y="710" text-anchor="middle" font-size="10" fill="#4a148c">Conditioned response</text>
+
+                    <!-- Thalamus -->
+                    <rect x="125" y="760" width="200" height="70" rx="10" fill="#ce93d8" stroke="#6a1b9a" stroke-width="3"/>
+                    <text x="225" y="785" text-anchor="middle" font-size="13" font-weight="bold">Thalamus</text>
+                    <text x="225" y="805" text-anchor="middle" font-size="10" fill="#4a148c">Overactive relay</text>
+
+                    <!-- Arrows -->
+                    <defs>
+                        <marker id="arrowpurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+                            <path d="M0,0 L0,6 L9,3 z" fill="#6a1b9a" />
+                        </marker>
+                        <marker id="arroworange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+                            <path d="M0,0 L0,6 L9,3 z" fill="#e65100" />
+                        </marker>
+                    </defs>
+
+                    <!-- Trauma to HPA -->
+                    <line x1="225" y1="90" x2="225" y2="130" stroke="#e65100" stroke-width="4" marker-end="url(#arroworange)"/>
+
+                    <!-- HPA to Amygdala -->
+                    <line x1="180" y1="190" x2="145" y2="230" stroke="#e65100" stroke-width="4" marker-end="url(#arroworange)"/>
+
+                    <!-- HPA to Hippocampus -->
+                    <line x1="270" y1="190" x2="305" y2="230" stroke="#e65100" stroke-width="4" marker-end="url(#arroworange)"/>
+
+                    <!-- Amygdala to convergence -->
+                    <line x1="145" y1="300" x2="180" y2="340" stroke="#6a1b9a" stroke-width="4" marker-end="url(#arrowpurple)"/>
+
+                    <!-- Hippocampus to convergence -->
+                    <line x1="305" y1="300" x2="270" y2="340" stroke="#6a1b9a" stroke-width="4" marker-end="url(#arrowpurple)"/>
+
+                    <!-- Convergence to OFC -->
+                    <line x1="225" y1="390" x2="225" y2="430" stroke="#6a1b9a" stroke-width="4" marker-end="url(#arrowpurple)"/>
+
+                    <!-- OFC to ACC -->
+                    <line x1="225" y1="500" x2="225" y2="540" stroke="#6a1b9a" stroke-width="3" marker-end="url(#arrowpurple)"/>
+
+                    <!-- ACC to Striatum -->
+                    <line x1="225" y1="610" x2="225" y2="650" stroke="#6a1b9a" stroke-width="3" marker-end="url(#arrowpurple)"/>
+
+                    <!-- Striatum to Thalamus -->
+                    <line x1="225" y1="720" x2="225" y2="760" stroke="#6a1b9a" stroke-width="3" marker-end="url(#arrowpurple)"/>
+
+                    <!-- Feedback loop -->
+                    <path d="M 125 795 Q 50 600 125 465" stroke="#6a1b9a" stroke-width="3" fill="none" marker-end="url(#arrowpurple)"/>
+                    <text x="40" y="630" font-size="11" fill="#6a1b9a" transform="rotate(-90 40 630)">Maintains cycle</text>
+                </svg>
+            </div>
+
+            <!-- Genetic Predisposition OCD -->
+            <div class="pathway">
+                <h2 class="genetic-title">Genetic/Primary OCD</h2>
+                <svg width="450" height="850" viewBox="0 0 450 850">
+                    <!-- Genetic factors -->
+                    <rect x="75" y="20" width="300" height="70" rx="10" fill="#1976d2" stroke="#0d47a1" stroke-width="3"/>
+                    <text x="225" y="45" text-anchor="middle" font-size="14" font-weight="bold" fill="white">GENETIC PREDISPOSITION</text>
+                    <text x="225" y="65" text-anchor="middle" font-size="11" fill="white">Inherited variations in:</text>
+                    <text x="225" y="80" text-anchor="middle" font-size="11" fill="white">SLC1A1, SAPAP3, SLITRK5, serotonin genes</text>
+
+                    <!-- Neurodevelopmental -->
+                    <rect x="75" y="130" width="300" height="60" rx="10" fill="#1e88e5" stroke="#0d47a1" stroke-width="3"/>
+                    <text x="225" y="155" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Neurodevelopmental Differences</text>
+                    <text x="225" y="175" text-anchor="middle" font-size="11" fill="white">Present from early brain development</text>
+
+                    <!-- Structural abnormalities -->
+                    <rect x="75" y="230" width="300" height="70" rx="10" fill="#42a5f5" stroke="#1565c0" stroke-width="3"/>
+                    <text x="225" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Structural Brain Differences</text>
+                    <text x="225" y="270" text-anchor="middle" font-size="11" fill="white">Reduced caudate volume,</text>
+                    <text x="225" y="285" text-anchor="middle" font-size="11" fill="white">altered white matter connectivity,</text>
+                    <text x="225" y="300" text-anchor="middle" font-size="11" fill="white">abnormal CSTC circuit development</text>
+
+                    <!-- Primary CSTC dysfunction -->
+                    <rect x="100" y="340" width="250" height="50" rx="10" fill="#1565c0" stroke="#0d47a1" stroke-width="3"/>
+                    <text x="225" y="365" text-anchor="middle" font-size="12" font-weight="bold" fill="white">PRIMARY CSTC</text>
+                    <text x="225" y="382" text-anchor="middle" font-size="12" font-weight="bold" fill="white">CIRCUIT DYSFUNCTION</text>
+
+                    <!-- OFC -->
+                    <rect x="125" y="430" width="200" height="70" rx="10" fill="#ef5350" stroke="#c62828" stroke-width="3"/>
+                    <text x="225" y="455" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Orbitofrontal</text>
+                    <text x="225" y="472" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Cortex</text>
+                    <text x="225" y="490" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffeb3b">HYPERACTIVE</text>
+
+                    <!-- ACC -->
+                    <rect x="125" y="540" width="200" height="70" rx="10" fill="#ef5350" stroke="#c62828" stroke-width="3"/>
+                    <text x="225" y="565" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Anterior Cingulate</text>
+                    <text x="225" y="582" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Cortex</text>
+                    <text x="225" y="600" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffeb3b">HYPERACTIVE</text>
+
+                    <!-- Striatum -->
+                    <rect x="125" y="650" width="200" height="70" rx="10" fill="#ffa726" stroke="#e65100" stroke-width="3"/>
+                    <text x="225" y="675" text-anchor="middle" font-size="13" font-weight="bold">Striatum</text>
+                    <text x="225" y="692" text-anchor="middle" font-size="13" font-weight="bold">(Caudate)</text>
+                    <text x="225" y="710" text-anchor="middle" font-size="11" font-weight="bold" fill="#bf360c">STRUCTURAL DEFICIT</text>
+
+                    <!-- Thalamus -->
+                    <rect x="125" y="760" width="200" height="70" rx="10" fill="#ef5350" stroke="#c62828" stroke-width="3"/>
+                    <text x="225" y="785" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Thalamus</text>
+                    <text x="225" y="805" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffeb3b">HYPERACTIVE</text>
+
+                    <!-- Arrows -->
+                    <defs>
+                        <marker id="arrowblue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+                            <path d="M0,0 L0,6 L9,3 z" fill="#0d47a1" />
+                        </marker>
+                        <marker id="arrowred2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+                            <path d="M0,0 L0,6 L9,3 z" fill="#c62828" />
+                        </marker>
+                    </defs>
+
+                    <!-- Genetic to neurodevelopmental -->
+                    <line x1="225" y1="90" x2="225" y2="130" stroke="#0d47a1" stroke-width="4" marker-end="url(#arrowblue)"/>
+
+                    <!-- Neurodevelopmental to structural -->
+                    <line x1="225" y1="190" x2="225" y2="230" stroke="#0d47a1" stroke-width="4" marker-end="url(#arrowblue)"/>
+
+                    <!-- Structural to primary dysfunction -->
+                    <line x1="225" y1="300" x2="225" y2="340" stroke="#0d47a1" stroke-width="4" marker-end="url(#arrowblue)"/>
+
+                    <!-- Primary dysfunction to OFC -->
+                    <line x1="225" y1="390" x2="225" y2="430" stroke="#c62828" stroke-width="4" marker-end="url(#arrowred2)"/>
+
+                    <!-- OFC to ACC -->
+                    <line x1="225" y1="500" x2="225" y2="540" stroke="#c62828" stroke-width="4" marker-end="url(#arrowred2)"/>
+
+                    <!-- ACC to Striatum -->
+                    <line x1="225" y1="610" x2="225" y2="650" stroke="#c62828" stroke-width="4" marker-end="url(#arrowred2)"/>
+
+                    <!-- Striatum to Thalamus (weak) -->
+                    <line x1="225" y1="720" x2="225" y2="760" stroke="#e65100" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrowred2)"/>
+                    <text x="245" y="740" font-size="11" fill="#e65100">Weak</text>
+
+                    <!-- Feedback loop -->
+                    <path d="M 125 795 Q 50 600 125 465" stroke="#c62828" stroke-width="4" fill="none" marker-end="url(#arrowred2)"/>
+                    <text x="35" y="630" font-size="11" fill="#c62828" transform="rotate(-90 35 630)">Overactive loop</text>
+
+                    <!-- Neurotransmitter note -->
+                    <rect x="50" y="200" width="150" height="35" rx="5" fill="#fff3e0" stroke="#ff6f00" stroke-width="2"/>
+                    <text x="125" y="215" text-anchor="middle" font-size="10" font-weight="bold" fill="#e65100">Intrinsic NT</text>
+                    <text x="125" y="228" text-anchor="middle" font-size="10" fill="#e65100">imbalances</text>
+                </svg>
+            </div>
+        </div>
+
+        <div class="legend">
+            <h3>Legend</h3>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #ff6f00; border-color: #e65100;"></div>
+                <span><strong>Trauma/Stress Origin:</strong> External trigger initiating the cascade</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #ab47bc; border-color: #6a1b9a;"></div>
+                <span><strong>Trauma-Affected Structures:</strong> Amygdala and hippocampus primarily involved</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #ce93d8; border-color: #6a1b9a;"></div>
+                <span><strong>Secondary CSTC Dysfunction:</strong> Circuit becomes dysfunctional after trauma impact</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #1976d2; border-color: #0d47a1;"></div>
+                <span><strong>Genetic Origin:</strong> Inherited predisposition from birth</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #ef5350; border-color: #c62828;"></div>
+                <span><strong>Primary CSTC Hyperactivity:</strong> Intrinsic circuit dysfunction from development</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #ffa726; border-color: #e65100;"></div>
+                <span><strong>Structural Deficit:</strong> Reduced volume/structural abnormality</span>
+            </div>
+        </div>
+
+        <div class="key-points">
+            <h3>Critical Differences Between Trauma-Induced vs. Genetic OCD</h3>
+
+            <h4 style="color: #6a1b9a;">Trauma/Environment-Induced OCD:</h4>
+            <ul>
+                <li><strong>Temporal Pattern:</strong> Develops AFTER traumatic event or chronic stress exposure. Clear onset can often be identified.</li>
+
+                <li><strong>Initiating Mechanism:</strong>
+                    <ul>
+                        <li>Starts with external stressor activating stress response systems</li>
+                        <li>HPA axis becomes dysregulated with chronic cortisol elevation</li>
+                        <li>Amygdala becomes hyperactive (fear conditioning, threat detection)</li>
+                        <li>Hippocampus altered (trauma memory consolidation and retrieval)</li>
+                    </ul>
+                </li>
+
+                <li><strong>Pathway to CSTC Circuit:</strong> The trauma response SECONDARILY affects the CSTC circuit. The obsessions/compulsions develop as a coping mechanism or conditioned response to manage anxiety and fear.</li>
+
+                <li><strong>Brain Changes:</strong> Functional changes that develop over time due to stress exposure. May show:
+                    <ul>
+                        <li>Amygdala hyperactivity and increased volume</li>
+                        <li>Hippocampal atrophy from chronic cortisol</li>
+                        <li>Learned patterns of neural firing</li>
+                        <li>Changes are often more reversible with treatment</li>
+                    </ul>
+                </li>
+
+                <li><strong>Neurotransmitters:</strong> Imbalances develop as a result of chronic stress:
+                    <ul>
+                        <li>Elevated cortisol affecting multiple systems</li>
+                        <li>Norepinephrine dysregulation (stress response)</li>
+                        <li>Serotonin depletion from chronic stress</li>
+                        <li>Glutamate excitotoxicity from stress</li>
+                    </ul>
+                </li>
+
+                <li><strong>Symptom Character:</strong> Often more anxiety and fear-based. Obsessions may be more directly related to trauma content. May have concurrent PTSD symptoms.</li>
+
+                <li><strong>Treatment Response:</strong>
+                    <ul>
+                        <li>May respond better to trauma-focused therapy (EMDR, trauma-focused CBT)</li>
+                        <li>Addressing underlying trauma can improve OCD symptoms</li>
+                        <li>May need stress management and HPA axis regulation</li>
+                        <li>SSRIs still helpful but combined approach often needed</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h4 style="color: #d32f2f; margin-top: 25px;">Genetic/Primary OCD:</h4>
+            <ul>
+                <li><strong>Temporal Pattern:</strong> Present from childhood/adolescence. No clear environmental trigger. Gradual onset with neurodevelopment.</li>
+
+                <li><strong>Initiating Mechanism:</strong>
+                    <ul>
+                        <li>Starts with genetic variations affecting brain development</li>
+                        <li>Inherited differences in neurotransmitter systems (especially serotonin)</li>
+                        <li>Intrinsic structural abnormalities in CSTC circuit</li>
+                    </ul>
+                </li>
+
+                <li><strong>Pathway to CSTC Circuit:</strong> The CSTC circuit is PRIMARY dysfunctional from the start. This is the core problem, not a secondary effect.</li>
+
+                <li><strong>Brain Changes:</strong> Structural and developmental differences present from early life:
+                    <ul>
+                        <li>Reduced caudate nucleus volume (often visible on imaging)</li>
+                        <li>Altered white matter connectivity in CSTC pathways</li>
+                        <li>Intrinsic hyperactivity in OFC, ACC, and thalamus</li>
+                        <li>Changes are more hardwired and structural</li>
+                    </ul>
+                </li>
+
+                <li><strong>Neurotransmitters:</strong> Primary imbalances from genetic variations:
+                    <ul>
+                        <li>Serotonin transporter gene variations (5-HTTLPR)</li>
+                        <li>Glutamate transporter deficits (SLC1A1 gene)</li>
+                        <li>Dopamine system variations in striatum</li>
+                        <li>GABA system dysfunction</li>
+                    </ul>
+                </li>
+
+                <li><strong>Symptom Character:</strong> Classic OCD symptoms (contamination, symmetry, checking, intrusive thoughts). Often follows typical OCD patterns. Strong family history common.</li>
+
+                <li><strong>Treatment Response:</strong>
+                    <ul>
+                        <li>Strong response to SSRIs (correcting serotonin deficit)</li>
+                        <li>ERP therapy highly effective (retraining the circuit)</li>
+                        <li>May require long-term management</li>
+                        <li>Deep brain stimulation for severe, treatment-resistant cases</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Trauma/Environment-Induced OCD</th>
+                    <th>Genetic/Primary OCD</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Age of Onset</strong></td>
+                    <td>Any age, after trauma/stress exposure</td>
+                    <td>Typically childhood or early adolescence</td>
+                </tr>
+                <tr>
+                    <td><strong>Trigger</strong></td>
+                    <td>Identifiable trauma or chronic stress</td>
+                    <td>No clear external trigger</td>
+                </tr>
+                <tr>
+                    <td><strong>Primary Brain Region</strong></td>
+                    <td>Amygdala/hippocampus → then CSTC</td>
+                    <td>CSTC circuit (caudate, OFC, ACC, thalamus)</td>
+                </tr>
+                <tr>
+                    <td><strong>Family History</strong></td>
+                    <td>May or may not be present</td>
+                    <td>Often strong family history</td>
+                </tr>
+                <tr>
+                    <td><strong>Comorbidities</strong></td>
+                    <td>Often PTSD, trauma-related disorders</td>
+                    <td>Often tics, Tourette's, other anxiety disorders</td>
+                </tr>
+                <tr>
+                    <td><strong>Brain Structure</strong></td>
+                    <td>Functional changes, stress-induced</td>
+                    <td>Structural abnormalities from development</td>
+                </tr>
+                <tr>
+                    <td><strong>Cortisol Levels</strong></td>
+                    <td>Often chronically elevated</td>
+                    <td>Typically normal baseline</td>
+                </tr>
+                <tr>
+                    <td><strong>First-Line Treatment</strong></td>
+                    <td>Trauma therapy + SSRIs + ERP</td>
+                    <td>SSRIs + ERP</td>
+                </tr>
+                <tr>
+                    <td><strong>Prognosis</strong></td>
+                    <td>Good if trauma addressed; may resolve</td>
+                    <td>Chronic but manageable with treatment</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="key-points" style="background-color: #fff3e0; margin-top: 30px;">
+            <h3 style="color: #e65100;">Important Note: The Diathesis-Stress Model</h3>
+            <p>In reality, most cases of OCD involve <strong>BOTH genetic predisposition AND environmental factors</strong>. This is called the diathesis-stress model:</p>
+            <ul>
+                <li><strong>Diathesis (genetic vulnerability)</strong> + <strong>Stress (environmental trigger)</strong> = <strong>OCD manifestation</strong></li>
+                <li>Someone with genetic predisposition may not develop OCD without environmental stressors</li>
+                <li>Someone with strong genetic loading may develop OCD with minimal stress</li>
+                <li>Trauma can trigger OCD even in those with no genetic predisposition, but it's more difficult</li>
+                <li>The diagrams above show the "pure" forms for educational purposes, but most real cases are a combination</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
