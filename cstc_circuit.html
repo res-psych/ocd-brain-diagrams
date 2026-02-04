@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSTC Circuit Diagram</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            max-width: 1000px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Cortico-Striato-Thalamo-Cortical (CSTC) Circuit</h1>
+        <p class="description">
+            The main brain circuit involved in OCD. Signals flow from the cortex through the striatum and thalamus,
+            creating a feedback loop. In OCD, this circuit becomes overactive.
+        </p>
+        <div class="mermaid">
+graph LR
+    A["Orbitofrontal Cortex<br/>(OFC)<br/>Decision making & error detection"] -->|"Excessive<br/>signaling"| B["Caudate Nucleus<br/>(Striatum)<br/>Habit regulation & filtering"]
+    B -->|"Weak<br/>inhibition"| C["Thalamus<br/>Relay station"]
+    C -->|"Overactive<br/>feedback"| A
+    D["Anterior Cingulate<br/>Cortex (ACC)<br/>Conflict monitoring"] -->|"Hyperactive<br/>input"| A
+    E["Amygdala<br/>Fear & emotion"] -->|"Enhanced<br/>threat signals"| A
+
+    style A fill:#ef5350,stroke:#c62828,stroke-width:3px,color:#fff
+    style B fill:#ffa726,stroke:#e65100,stroke-width:3px
+    style C fill:#ef5350,stroke:#c62828,stroke-width:3px,color:#fff
+    style D fill:#ef5350,stroke:#c62828,stroke-width:3px,color:#fff
+    style E fill:#ab47bc,stroke:#6a1b9a,stroke-width:3px,color:#fff
+        </div>
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                fontSize: '14px',
+                fontFamily: 'Arial, sans-serif'
+            }
+        });
+    </script>
+</body>
+</html>
